@@ -39,6 +39,3 @@ This project explores the Netflix Movies and TV Shows dataset to understand cont
 1. Clone the repository
 2. Open the Jupyter Notebook
 3. Run all cells from top to bottom
-
-## Author
-Aaliyah Bahru
